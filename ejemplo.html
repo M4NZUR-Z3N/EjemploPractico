@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Usuario</title>
+    <link rel="stylesheet" href="ejemplo.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Registro de Usuario</h1>
+        <p class="description">Ingresa tu nombre para registrarte en el sistema.</p>
+        
+        <form id="registroForm">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Manzur..." autocomplete="off">
+            <button type="submit">Registrar</button>
+        </form>
+        
+        <div class="hints">
+            <p><small><strong>Pruebas (En Consola):</strong></small></p>
+            <ul>
+                <li><small>Éxito: Solo letras (ej. "Manzur")</small></li>
+                <li><small>Error 400: Vacío o con números (ej. "Manzur123")</small></li>
+                <li><small>Error 500: Escribe "Error500" para simular fallo de servidor</small></li>
+            </ul>
+        </div>
+    </div>
+    <script src="ejemplo.js"></script>
+</body>
+</html>
